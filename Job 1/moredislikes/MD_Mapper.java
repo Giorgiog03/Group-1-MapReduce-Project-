@@ -13,7 +13,6 @@ public class MD_Mapper extends Mapper<LongWritable, Text, Text, DoubleWritable> 
         try {
             String[] values = value.toString().split(",(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)", -1);
 
-            // Evita le righe incomplete o malformate
             if (values.length < 10) {
                 return;
             }
